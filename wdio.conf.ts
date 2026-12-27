@@ -10,6 +10,9 @@ export const config: WebdriverIO.Config = {
   specs: ['./tests/**/*.spec.ts'],
   // One device: the spec files share it one after another.
   maxInstances: 1,
+  // No browser here. On Linux without a display, WebdriverIO would start its workers through
+  // `xvfb-run`, which breaks their connection to the main process.
+  autoXvfb: false,
   services: [['appium', { command: 'appium', args: { port: 4799 } }]],
   port: 4799,
   capabilities: [
