@@ -1,0 +1,9 @@
+{
+  "name": "My Demo App: Android tests",
+  "output": "report",
+  "plugins": {
+    "awesome": {
+      "options": { "groupBy": ["parentSuite"], "reportLanguage": "en" }
+    }
+  }
+}

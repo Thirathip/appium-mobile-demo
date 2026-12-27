@@ -1,0 +1,39 @@
+{
+  "name": "appium-mobile-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Appium and TypeScript tests for a public Android practice shop",
+  "author": "Thirathip",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@wdio/allure-reporter": "^9.32.0",
+    "@wdio/appium-service": "^9.32.0",
+    "@wdio/cli": "^9.32.0",
+    "@wdio/globals": "^9.31.3",
+    "@wdio/local-runner": "^9.32.0",
+    "@wdio/mocha-framework": "^9.32.0",
+    "@wdio/spec-reporter": "^9.32.0",
+    "allure": "^3.34.1",
+    "appium": "^3.9.1",
+    "appium-uiautomator2-driver": "^8.7.3",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "webdriverio": "^9.32.0"
+  },
+  "scripts": {
+    "app": "bash scripts/get-app.sh",
+    "test": "wdio run wdio.conf.ts",
+    "report": "allure generate results",
+    "lint": "eslint .",
+    "typecheck": "tsc",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  }
+}
