@@ -1,8 +1,11 @@
 # appium-mobile-demo
 
+[![tests](https://github.com/Thirathip/appium-mobile-demo/actions/workflows/tests.yml/badge.svg)](https://github.com/Thirathip/appium-mobile-demo/actions/workflows/tests.yml)
+
 Android tests in Appium + TypeScript, run against
 [My Demo App](https://github.com/saucelabs/my-demo-app-android), a public practice shop by Sauce Labs.
 
+**[Latest test report](https://thirathip.github.io/appium-mobile-demo/)** ·
 **[Bugs found](docs/BUGS.md)** · [Web and API tests](https://github.com/Thirathip/playwright-e2e-demo)
 
 <img src="docs/bolt-shirt.png" width="260" alt="Cart after adding one Bolt T-Shirt: quantity 10, total $ 159.90">
